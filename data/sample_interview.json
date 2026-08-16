@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-08-15T10:00:00",
+  "role": "Python Developer",
+  "total_questions": 5,
+  "interview": [
+    {
+      "question_number": 1,
+      "question": "What is the difference between a list and a tuple in Python?",
+      "answer": "Lists are mutable, meaning their elements can be changed after creation, while tuples are immutable. Lists use square brackets [] and tuples use parentheses (). Tuples are generally faster and can be used as dictionary keys, whereas lists cannot.",
+      "evaluation": {
+        "score": 8,
+        "technical_correctness": 8,
+        "relevance": 9,
+        "completeness": 7,
+        "clarity": 8,
+        "depth": 8,
+        "feedback": "Good explanation covering mutability, syntax, and use cases. Could have mentioned that tuples are hashable and slightly more memory efficient.",
+        "strengths": [
+          "Correctly identified mutability difference",
+          "Mentioned dictionary key use case"
+        ],
+        "gaps": [
+          "Did not mention memory efficiency",
+          "Could explain when to choose one over the other"
+        ]
+      }
+    },
+    {
+      "question_number": 2,
+      "question": "Explain Python decorators with an example.",
+      "answer": "A decorator is a function that takes another function as input and extends its behavior without explicitly modifying it. They use the @syntax. For example, a timing decorator can measure how long a function takes to execute.",
+      "evaluation": {
+        "score": 7,
+        "technical_correctness": 7,
+        "relevance": 8,
+        "completeness": 6,
+        "clarity": 7,
+        "depth": 7,
+        "feedback": "Decent conceptual explanation but lacked a concrete code example. The mention of @syntax is good but showing actual code would strengthen the answer.",
+        "strengths": [
+          "Correctly defined what a decorator is",
+          "Mentioned the @syntax shorthand"
+        ],
+        "gaps": [
+          "No actual code example provided",
+          "Did not explain closures or higher-order functions"
+        ]
+      }
+    },
+    {
+      "question_number": 3,
+      "question": "How does Python handle memory management and garbage collection?",
+      "answer": "Python uses reference counting to track objects. When an object's reference count drops to zero, it is deallocated. Python also has a cyclic garbage collector to detect and clean up reference cycles. Memory is managed by the Python memory manager and can be customized.",
+      "evaluation": {
+        "score": 8,
+        "technical_correctness": 8,
+        "relevance": 9,
+        "completeness": 7,
+        "clarity": 8,
+        "depth": 8,
+        "feedback": "Solid explanation of reference counting and cyclic GC. Could have mentioned the generational GC approach and the role of pymalloc.",
+        "strengths": [
+          "Correctly explained reference counting",
+          "Mentioned cyclic garbage collector"
+        ],
+        "gaps": [
+          "Did not mention generational garbage collection",
+          "Could discuss memory pools and pymalloc"
+        ]
+      }
+    },
+    {
+      "question_number": 4,
+      "question": "What are Python generators and why are they useful?",
+      "answer": "Generators are iterators that yield values one at a time using the yield keyword instead of returning all values at once. They are memory efficient because they generate items on-the-fly and do not store the entire sequence in memory. Useful for large datasets or infinite sequences.",
+      "evaluation": {
+        "score": 9,
+        "technical_correctness": 9,
+        "relevance": 9,
+        "completeness": 8,
+        "clarity": 9,
+        "depth": 9,
+        "feedback": "Excellent answer. Clearly explained yield, lazy evaluation, and memory efficiency. Mentioning generator expressions would make it perfect.",
+        "strengths": [
+          "Clear explanation of yield and lazy evaluation",
+          "Correctly identified memory efficiency benefit"
+        ],
+        "gaps": [
+          "Did not mention generator expressions",
+          "Could provide a concrete example"
+        ]
+      }
+    },
+    {
+      "question_number": 5,
+      "question": "You are given a large CSV file that does not fit in memory. How would you process it efficiently in Python?",
+      "answer": "I would use the csv module or pandas with chunksize parameter to read the file in chunks. Alternatively, I could use Dask for out-of-core computation. For simple row-wise processing, iterating line by line is also memory efficient.",
+      "evaluation": {
+        "score": 7,
+        "technical_correctness": 7,
+        "relevance": 8,
+        "completeness": 6,
+        "clarity": 7,
+        "depth": 7,
+        "feedback": "Good practical approach mentioning chunksize and Dask. However, did not mention memory mapping or standard library alternatives like file iterators.",
+        "strengths": [
+          "Mentioned pandas chunksize",
+          "Suggested Dask for larger workloads"
+        ],
+        "gaps": [
+          "Did not mention memory mapping",
+          "Could discuss tradeoffs between approaches"
+        ]
+      }
+    }
+  ],
+  "final_evaluation": {
+    "overall_score": 7.8,
+    "strengths": [
+      "Strong grasp of Python fundamentals",
+      "Good understanding of memory management concepts",
+      "Clear communication style"
+    ],
+    "weaknesses": [
+      "Occasional lack of concrete code examples",
+      "Some answers could be more comprehensive"
+    ],
+    "technical_gaps": [
+      "Needs deeper knowledge of advanced Python internals",
+      "Could strengthen understanding of performance optimization"
+    ],
+    "communication_feedback": "Generally clear and well-structured answers. Some responses would benefit from concrete examples and deeper elaboration.",
+    "recommended_improvements": [
+      "Practice writing code snippets during explanations",
+      "Study Python internals like GIL, pymalloc, and C extensions"
+    ],
+    "final_recommendation": "Technically promising candidate with solid fundamentals. Recommended for junior role with mentoring in advanced topics."
+  }
+}

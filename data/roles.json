@@ -1,0 +1,99 @@
+{
+  "Python Developer": {
+    "description": "Develops software using Python.",
+    "skills": [
+      "Python",
+      "OOP",
+      "REST APIs",
+      "Django",
+      "Flask"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "Python fundamentals",
+      "OOP",
+      "APIs",
+      "Web frameworks"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "description": "Builds and deploys ML models.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "Supervised learning",
+      "Neural networks",
+      "Model deployment"
+    ]
+  },
+  "AI Engineer": {
+    "description": "Develops AI systems and applications.",
+    "skills": [
+      "Python",
+      "LLMs",
+      "Prompt Engineering",
+      "RAG"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "LLMs",
+      "RAG",
+      "Agent systems",
+      "Fine-tuning"
+    ]
+  },
+  "Backend Developer": {
+    "description": "Builds server-side applications and APIs.",
+    "skills": [
+      "Python",
+      "Node.js",
+      "Databases",
+      "APIs",
+      "Microservices"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "API design",
+      "Databases",
+      "Caching",
+      "Message queues"
+    ]
+  },
+  "Computer Vision Engineer": {
+    "description": "Develops computer vision and image processing solutions.",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "Deep Learning",
+      "Image Processing"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "Object detection",
+      "Image classification",
+      "Segmentation"
+    ]
+  },
+  "C++ Developer": {
+    "description": "Develops high-performance software using C++.",
+    "skills": [
+      "C++",
+      "OOP",
+      "STL",
+      "Memory Management",
+      "Multithreading"
+    ],
+    "difficulty": "Fresher",
+    "focus_areas": [
+      "C++ fundamentals",
+      "OOP",
+      "STL",
+      "Memory management"
+    ]
+  }
+}
